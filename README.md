@@ -70,9 +70,11 @@ The resource map shows `VPC_test`, its subnet, route table, and network connecti
 2. Select **Create subnet**.
 3. Choose the custom VPC `VPC_test` (`192.168.0.0/20`) from the VPC selector.
 
-![Subnet list](images/02-subnets-list.png)
+![Subnet list]  <img width="1916" height="548" alt="02-subnets-list" src="https://github.com/user-attachments/assets/8de5872a-7437-4117-8613-8ba97f668d33" />
 
-![Select the custom VPC](images/03-select-vpc-for-subnet.png)
+
+![Select the custom VPC]  <img width="1891" height="508" alt="03-select-vpc-for-subnet" src="https://github.com/user-attachments/assets/68a76ce4-b6bf-4792-8f3b-45c02a0a76a1" />
+
 
 ### Step 3 — Configure the subnet
 
@@ -88,9 +90,11 @@ Enter the following values:
 
 Then choose **Create subnet**.
 
-![Subnet settings](images/04-configure-subnet.png)
+![Subnet settings] <img width="1905" height="847" alt="04-configure-subnet" src="https://github.com/user-attachments/assets/b1061d52-eeda-4f0c-b7a5-02d1eafd1ddc" />
 
-![Subnet CIDR and Name tag](images/05-subnet-cidr-and-tag.png)
+
+![Subnet CIDR and Name tag] <img width="1917" height="835" alt="05-subnet-cidr-and-tag" src="https://github.com/user-attachments/assets/412c7df9-f7e7-4a2e-af68-415ba35fab4e" />
+
 
 **CIDR note:** A `/28` subnet contains 16 total IPv4 addresses. AWS reserves 5 addresses in every subnet, leaving 11 usable IPv4 addresses for resources. The subnet CIDR must be contained within the VPC CIDR and must not overlap another subnet in the same VPC.
 
@@ -101,9 +105,11 @@ Then choose **Create subnet**.
 3. Enter the name tag `Gateway_test`.
 4. Choose **Create internet gateway**.
 
-![Internet Gateways page](images/06-internet-gateway-list.png)
+![Internet Gateways page] <img width="1912" height="563" alt="06-internet-gateway-list" src="https://github.com/user-attachments/assets/2cd00945-f3cf-41b2-a744-0edfb7d9d0d3" />
 
-![Create Internet Gateway](images/07-create-internet-gateway.png)
+
+![Create Internet Gateway] <img width="1915" height="617" alt="07-create-internet-gateway" src="https://github.com/user-attachments/assets/39dab4d6-0966-4a4b-b5e4-94839b35f36a" />
+
 
 An Internet Gateway is created separately from a VPC. Creating it does not automatically attach it to the VPC or make a subnet public.
 
@@ -114,7 +120,8 @@ An Internet Gateway is created separately from a VPC. Creating it does not autom
 3. Select `VPC_test` (`vpc-06c8857e8b57ba09c`).
 4. Choose **Attach internet gateway**.
 
-![Attach Internet Gateway to VPC](images/08-attach-internet-gateway.png)
+![Attach Internet Gateway to VPC] <img width="1910" height="843" alt="08-attach-internet-gateway" src="https://github.com/user-attachments/assets/c63f8e32-93a8-421d-b930-b65a938f81cc" />
+
 
 After attachment, the Internet Gateway state should show **Attached** and the VPC ID should be the custom VPC.
 
