@@ -59,7 +59,8 @@ The diagram represents the intended configuration from this lab. The route table
 
 The VPC CIDR defines the private IPv4 address range available for subnets in this VPC. The `/20` block contains 4,096 IPv4 addresses (`192.168.0.0` through `192.168.15.255`).
 
-![VPC and resource map](images/01-vpc-created-resource-map.png)
+![VPC and resource map] <img width="1912" height="866" alt="01-vpc-created-resource-map" src="https://github.com/user-attachments/assets/af847d32-2882-44bb-a343-d9404e17957b" />
+
 
 The resource map shows `VPC_test`, its subnet, route table, and network connection. The VPC ID visible in the screenshot is `vpc-06c8857e8b57ba09c`.
 
