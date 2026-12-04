@@ -136,9 +136,11 @@ After attachment, the Internet Gateway state should show **Attached** and the VP
    - **Target:** Internet Gateway — select `Gateway_test`.
 6. Choose **Save changes**.
 
-![Route table details](images/09-route-table-details.png)
+![Route table details] <img width="1901" height="646" alt="09-route-table-details" src="https://github.com/user-attachments/assets/7c64239b-501d-432b-b2ac-f746523e4eb3" />
 
-![Add default route to Internet Gateway](images/10-add-default-route.png)
+
+![Add default route to Internet Gateway] <img width="1913" height="477" alt="10-add-default-route" src="https://github.com/user-attachments/assets/9623d6f6-2418-406c-90a5-8b8dee83864a" />
+
 
 The route table should contain these two IPv4 routes:
 
