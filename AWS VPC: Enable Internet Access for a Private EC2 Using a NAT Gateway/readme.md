@@ -4,7 +4,8 @@ A hands-on AWS networking lab showing how to let an EC2 instance in a **private 
 
 ## Architecture
 
-![AWS VPC NAT Gateway architecture](images/nat-gateway-architecture.png)
+![AWS VPC NAT Gateway architecture](<img width="1290" height="860" alt="image" src="https://github.com/user-attachments/assets/22626bca-7fcb-469a-bbb5-20a9a35b1287" />
+)
 
 ### Traffic flow
 
