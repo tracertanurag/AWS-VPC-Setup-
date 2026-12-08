@@ -2,7 +2,53 @@
 
 A hands-on AWS networking lab showing how to let an EC2 instance in a **private subnet** access the internet for package downloads, operating-system updates, and outbound API requests—without assigning the instance a public IP address.
 
-## Architecture
+## Architecture Overview
+
+                       INTERNET
+                           |
+                           |
+                  +------------------+
+                  | Internet Gateway |
+                  |      (IGW)       |
+                  +------------------+
+                           |
+                           |
+        +--------------------------------------+
+        |               AWS VPC                |
+        |              10.0.0.0/16              |
+        |                                      |
+        |   +------------------------------+   |
+        |   |         PUBLIC SUBNET        |   |
+        |   |         10.0.1.0/24          |   |
+        |   |                              |   |
+        |   |   +----------------------+   |   |
+        |   |   |     NAT Gateway      |   |   |
+        |   |   |     Elastic IP       |   |   |
+        |   |   +----------------------+   |   |
+        |   |                              |   |
+        |   |   +----------------------+   |   |
+        |   |   |      Public EC2      |   |   |
+        |   |   |    (Bastion Host)    |   |   |
+        |   |   +----------------------+   |   |
+        |   +--------------|---------------+   |
+        |                  |                   |
+        |                  |                   |
+        |   +--------------|---------------+   |
+        |   |        PRIVATE SUBNET        |   |
+        |   |        10.0.2.0/24           |   |
+        |   |                              |   |
+        |   |   +----------------------+   |   |
+        |   |   |      Private EC2     |   |   |
+        |   |   |     No Public IP     |   |   |
+        |   |   +----------------------+   |   |
+        |   +------------------------------+   |
+        |                                      |
+        +--------------------------------------+
+
+          SSH: Public EC2 → Private EC2
+
+          INTERNET: Private EC2 → NAT Gateway
+                    → IGW → Internet
 
 ![AWS VPC NAT Gateway architecture](<img width="1290" height="860" alt="image" src="https://github.com/user-attachments/assets/22626bca-7fcb-469a-bbb5-20a9a35b1287" />
 )
