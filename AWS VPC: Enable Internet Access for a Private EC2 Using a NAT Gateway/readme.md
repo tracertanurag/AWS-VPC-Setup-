@@ -301,5 +301,4 @@ Because it needs a route through the Internet Gateway to communicate with intern
 
 ---
 
-*Suggested repository location: `AWS/VPC/NAT-Gateway-Private-EC2/README.md`*
 
