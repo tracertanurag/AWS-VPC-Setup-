@@ -50,9 +50,6 @@ A hands-on AWS networking lab showing how to let an EC2 instance in a **private 
           INTERNET: Private EC2 → NAT Gateway
                     → IGW → Internet
 
-![AWS VPC NAT Gateway architecture](<img width="1290" height="860" alt="image" src="https://github.com/user-attachments/assets/22626bca-7fcb-469a-bbb5-20a9a35b1287" />
-)
-
 ### Traffic flow
 
 1. The private EC2 instance initiates a connection to an internet destination.
@@ -87,9 +84,10 @@ Configure internet access for a private EC2 instance so it can:
 | Elastic IP | Associated with the NAT Gateway |
 
 > The IP addresses above are examples. Your actual EC2 private addresses, subnet IDs, NAT Gateway ID, and Elastic IP will differ.
-VPC > <img width="1896" height="846" alt="image" src="https://github.com/user-attachments/assets/0159a2c5-ee15-4daa-9abd-c4049f4e8f65" />
 
-Subnet Public > <img width="1906" height="846" alt="image" src="https://github.com/user-attachments/assets/69e2a623-a947-4cba-964d-4d14440dadda" />
+VPC  <img width="1896" height="846" alt="image" src="https://github.com/user-attachments/assets/0159a2c5-ee15-4daa-9abd-c4049f4e8f65" />
+
+Subnet Public  <img width="1906" height="846" alt="image" src="https://github.com/user-attachments/assets/69e2a623-a947-4cba-964d-4d14440dadda" />
 
 
 
