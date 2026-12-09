@@ -84,9 +84,10 @@ VPC: 10.0.0.0/16
     └── Private EC2
 ```
 
-**Screenshot to add:** VPC details showing the VPC ID and CIDR, plus the subnet list showing both subnets and their VPC association.
+**Screenshot :** VPC details showing the VPC ID and CIDR, plus the subnet list showing both subnets and their VPC association.
 
-Save your screenshot as `images/01-vpc-and-subnets.png`.
+<img width="1643" height="738" alt="Screenshot 2026-12-09 191121" src="https://github.com/user-attachments/assets/54244780-b998-4e27-b61d-60c8513d41ef" />
+
 
 ## 4. Step 2 — Check the public route table
 
