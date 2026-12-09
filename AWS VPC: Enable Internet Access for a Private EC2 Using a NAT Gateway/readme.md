@@ -77,16 +77,21 @@ Configure internet access for a private EC2 instance so it can:
 
 | Component | Example configuration |
 |---|---|
-| VPC | `10.0.0.0/16` |
-| Public subnet | `10.0.1.0/24` |
-| Private subnet | `10.0.2.0/24` |
-| Public EC2 (bastion) | `10.0.1.10` (example private address) |
-| Private EC2 | `10.0.2.10` (example private address; no public IP) |
+| VPC | `192.168.0.0/24` |
+| Public subnet | `192.168.0.0/28` |
+| Private subnet | `192.168.0.16/28` |
+| Public EC2 (bastion) | `192.168.0.9` (example private address) |
+| Private EC2 | `192.168.0.18` (example private address; no public IP) |
 | Internet Gateway | Attached to the VPC |
 | NAT Gateway | Public NAT Gateway in the public subnet |
 | Elastic IP | Associated with the NAT Gateway |
 
 > The IP addresses above are examples. Your actual EC2 private addresses, subnet IDs, NAT Gateway ID, and Elastic IP will differ.
+VPC > <img width="1896" height="846" alt="image" src="https://github.com/user-attachments/assets/0159a2c5-ee15-4daa-9abd-c4049f4e8f65" />
+
+Subnet Public > <img width="1906" height="846" alt="image" src="https://github.com/user-attachments/assets/69e2a623-a947-4cba-964d-4d14440dadda" />
+
+
 
 ## 3. Prerequisites
 
