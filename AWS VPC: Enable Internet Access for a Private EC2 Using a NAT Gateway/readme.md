@@ -132,6 +132,9 @@ Ensure these routes exist:
 | `10.0.0.0/16` | `local` |
 | `0.0.0.0/0` | Internet Gateway (`igw-...`) |
 
+<img width="1672" height="520" alt="image" src="https://github.com/user-attachments/assets/d124e2be-742e-485d-878d-568dcd5c042a" />
+
+
 Associate this route table with the **public subnet**. This route lets the NAT Gateway reach internet destinations through the Internet Gateway.
 
 ## 6. Step 3 — Configure the private route table
@@ -144,6 +147,9 @@ Add or verify:
 |---|---|
 | `10.0.0.0/16` | `local` |
 | `0.0.0.0/0` | NAT Gateway (`nat-...`) |
+
+<img width="1906" height="552" alt="image" src="https://github.com/user-attachments/assets/e88faf6c-ded1-47d6-9a49-4eea20047bc7" />
+
 
 Associate this route table with the **private subnet**. The default route sends traffic for destinations outside the VPC to the NAT Gateway.
 
