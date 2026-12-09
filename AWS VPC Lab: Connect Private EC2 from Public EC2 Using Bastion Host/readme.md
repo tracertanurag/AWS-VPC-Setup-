@@ -6,8 +6,46 @@
 
 ## 1. Architecture
 
-![AWS bastion host architecture](ec2-bastion-architecture.png)
-
+                 YOUR WINDOWS MACHINE
+                         |
+                         |
+                    SSH (Port 22)
+                         |
+                         |
+                 INTERNET GATEWAY
+                         |
+                         |
+        +--------------------------------------+
+        |              AWS VPC                 |
+        |              10.0.0.0/16             |
+        |                                      |
+        |       PUBLIC SUBNET                  |
+        |        10.0.1.0/24                   |
+        |                                      |
+        |       +------------------+           |
+        |       |    Public EC2    |           |
+        |       |   Bastion Host   |           |
+        |       |                  |           |
+        |       | Private IP       |           |
+        |       | 10.0.1.10        |           |
+        |       | Public IP        |           |
+        |       +------------------+           |
+        |                |                     |
+        |                | SSH (Port 22)       |
+        |                | Private IP          |
+        |                |                     |
+        |       PRIVATE SUBNET                 |
+        |        10.0.2.0/24                   |
+        |                                      |
+        |       +------------------+           |
+        |       |   Private EC2    |           |
+        |       |                  |           |
+        |       | Private IP       |           |
+        |       | 10.0.2.10        |           |
+        |       | No Public IP     |           |
+        |       +------------------+           |
+        |                                      |
+        +--------------------------------------+
 ### Example network configuration
 
 | Component | Example configuration |
