@@ -134,6 +134,9 @@ Ensure these routes exist:
 
 <img width="1672" height="520" alt="image" src="https://github.com/user-attachments/assets/d124e2be-742e-485d-878d-568dcd5c042a" />
 
+<img width="1905" height="506" alt="image" src="https://github.com/user-attachments/assets/dba3707d-b2a6-41a7-88c7-6b174c1d6028" />
+
+
 
 Associate this route table with the **public subnet**. This route lets the NAT Gateway reach internet destinations through the Internet Gateway.
 
