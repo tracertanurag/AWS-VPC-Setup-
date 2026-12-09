@@ -373,21 +373,3 @@ Key concepts covered:
 **Protocol:** SSH over TCP 22  
 **Status:** Completed after successful connectivity verification
 
-## Repository folder structure
-
-```text
-05-EC2-Communication/
-├── README.md
-└── images/
-    ├── 01-vpc-and-subnets.png
-    ├── 02-public-route-table.png
-    ├── 03-private-route-table.png
-    ├── 04-public-ec2-security-group.png
-    ├── 05-private-ec2-security-group.png
-    ├── 06-ec2-instances.png
-    ├── 07-ssh-to-public-ec2.png
-    └── 08-ssh-to-private-ec2.png
-```
-
-The `images/` folder entries above are placeholders for real screenshots you capture in your AWS account. The architecture diagram included with this guide is an original illustrative diagram, not an AWS Console screenshot.
-
