@@ -87,7 +87,10 @@ Configure internet access for a private EC2 instance so it can:
 
 VPC  <img width="1896" height="846" alt="image" src="https://github.com/user-attachments/assets/0159a2c5-ee15-4daa-9abd-c4049f4e8f65" />
 
-Subnet Public  <img width="1906" height="846" alt="image" src="https://github.com/user-attachments/assets/69e2a623-a947-4cba-964d-4d14440dadda" />
+Public Subnet  <img width="1906" height="846" alt="image" src="https://github.com/user-attachments/assets/69e2a623-a947-4cba-964d-4d14440dadda" />
+
+Private Subnet <img width="1912" height="827" alt="image" src="https://github.com/user-attachments/assets/2c6d6cfc-84ea-4e95-9e86-84afda1dcafe" />
+
 
 
 
