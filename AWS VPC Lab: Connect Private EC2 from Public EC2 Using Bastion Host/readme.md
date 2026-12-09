@@ -214,7 +214,8 @@ Replace the example public IP with the actual public IPv4 address of your bastio
 
 After successful authentication, you should have a shell on the public EC2.
 
-**Screenshot to add:** PowerShell showing a successful SSH login to the public EC2. Save as `images/07-ssh-to-public-ec2.png`.
+**Screenshot ** PowerShell showing a successful SSH login to the public EC2.  `<img width="1675" height="747" alt="Screenshot 2026-12-09 183549" src="https://github.com/user-attachments/assets/c4d60adc-bd52-454a-9570-fb50ef8758a1" />
+
 
 ## 9. Step 7 — Connect from the public EC2 to the private EC2
 
@@ -228,7 +229,8 @@ Open PowerShell as Administrator:
 
 ```powershell
 Set-Service ssh-agent -StartupType Automatic
-Start-Service ssh-agent
+Start-Service ssh-agent  <img width="877" height="226" alt="Screenshot 2026-12-09 183517" src="https://github.com/user-attachments/assets/9b0b6d12-7516-43d5-9bf6-466550eb2cfc" />
+
 ```
 
 Add your key:
@@ -273,7 +275,8 @@ Replace the username and private IP with the values for your instance.
 
 Do not copy your PEM private key to the bastion host.
 
-**Screenshot to add:** Terminal showing the SSH session from the bastion host to the private EC2. Save as `images/08-ssh-to-private-ec2.png`.
+**Screenshot :** Terminal showing the SSH session from the bastion host to the private EC2. `<img width="1021" height="923" alt="Screenshot 2026-12-09 183636" src="https://github.com/user-attachments/assets/539266e2-d4b5-472a-b4d9-095452b67f52" />
+`.
 
 ## 10. Step 8 — Verify the private EC2 session
 
