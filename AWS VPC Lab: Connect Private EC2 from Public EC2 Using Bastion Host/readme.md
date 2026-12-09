@@ -229,8 +229,7 @@ Open PowerShell as Administrator:
 
 ```powershell
 Set-Service ssh-agent -StartupType Automatic
-Start-Service ssh-agent  <img width="877" height="226" alt="Screenshot 2026-12-09 183517" src="https://github.com/user-attachments/assets/9b0b6d12-7516-43d5-9bf6-466550eb2cfc" />
-
+Start-Service ssh-agent  
 ```
 
 Add your key:
@@ -238,6 +237,8 @@ Add your key:
 ```powershell
 ssh-add "$HOME\Downloads\mykey.pem"
 ```
+<img width="877" height="226" alt="Screenshot 2026-12-09 183517" src="https://github.com/user-attachments/assets/9b0b6d12-7516-43d5-9bf6-466550eb2cfc" />
+
 
 Confirm the key is loaded:
 
