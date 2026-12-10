@@ -17,17 +17,17 @@
                          |
         +--------------------------------------+
         |              AWS VPC                 |
-        |              10.0.0.0/16             |
+        |              192.168.0.0/24          |
         |                                      |
         |       PUBLIC SUBNET                  |
-        |        10.0.1.0/24                   |
+        |        192.168.0.0/28                |
         |                                      |
         |       +------------------+           |
         |       |    Public EC2    |           |
         |       |   Bastion Host   |           |
         |       |                  |           |
         |       | Private IP       |           |
-        |       | 10.0.1.10        |           |
+        |       | 192.168.0.10     |           |
         |       | Public IP        |           |
         |       +------------------+           |
         |                |                     |
@@ -35,13 +35,13 @@
         |                | Private IP          |
         |                |                     |
         |       PRIVATE SUBNET                 |
-        |        10.0.2.0/24                   |
+        |        192.168.0.16/28               |
         |                                      |
         |       +------------------+           |
         |       |   Private EC2    |           |
         |       |                  |           |
         |       | Private IP       |           |
-        |       | 10.0.2.10        |           |
+        |       | 192.168.0.20/28  |           |
         |       | No Public IP     |           |
         |       +------------------+           |
         |                                      |
@@ -50,12 +50,12 @@
 
 | Component | Example configuration |
 |---|---|
-| VPC | `10.0.0.0/16` |
-| Public subnet | `10.0.1.0/24` |
-| Private subnet | `10.0.2.0/24` |
-| Public EC2 private IP | `10.0.1.10` |
+| VPC | `192.168.0.0/24` |
+| Public subnet | `192.168.0.0/28` |
+| Private subnet | `192.168.0.16/28` |
+| Public EC2 private IP | `192.168.0.10` |
 | Public EC2 public IP | `13.x.x.x` (example only) |
-| Private EC2 private IP | `10.0.2.10` |
+| Private EC2 private IP | `192.68.0.20` |
 | SSH | TCP `22` |
 
 Both instances are in the same VPC. The VPC's automatically created **local route** allows traffic between the VPC subnets, subject to security groups and network ACLs.
@@ -70,17 +70,17 @@ Both instances are in the same VPC. The VPC's automatically created **local rout
 ## 3. Step 1 — Verify the VPC and subnets
 
 1. Open **AWS Console → VPC → Your VPCs**.
-2. Confirm the VPC CIDR is `10.0.0.0/16` (or note your actual CIDR).
+2. Confirm the VPC CIDR is `192.168.0.0/24` (or note your actual CIDR).
 3. Open **VPC → Subnets**.
 4. Confirm that the public and private subnets belong to the same VPC.
 
 Example:
 
 ```text
-VPC: 10.0.0.0/16
-├── Public subnet:  10.0.1.0/24
+VPC: 192.168.0.0./24
+├── Public subnet:  192.168.0.0/28
 │   └── Public EC2 / Bastion
-└── Private subnet: 10.0.2.0/24
+└── Private subnet: 192.168.0.16/28
     └── Private EC2
 ```
 
@@ -107,7 +107,6 @@ The route to the Internet Gateway, together with a public IPv4 address and suita
 
 **Screenshot :** Public route table showing both the `local` route and the default route to the Internet Gateway.
 
- <img width="1637" height="417" alt="image" src="https://github.com/user-attachments/assets/44b0ea0f-580c-43e1-87ba-042a4d47eb06" />
  <img width="1657" height="528" alt="Screenshot 2026-12-10 130136" src="https://github.com/user-attachments/assets/1c732361-9666-4951-9f3f-3b513e9c3c6e" />
 
 
@@ -119,7 +118,7 @@ The route to the Internet Gateway, together with a public IPv4 address and suita
 
 | Destination | Target |
 |---|---|
-| VPC CIDR (for example, `10.0.0.0/16`) | `local` |
+| VPC CIDR (for example, `192.168.0.0/24`) | `local` |
 
 A NAT Gateway is **not required** for SSH communication from the public EC2 to the private EC2 within the same VPC. A NAT Gateway is used for private-subnet resources that need outbound internet access, such as downloading operating-system updates.
 
@@ -156,9 +155,6 @@ This allows SSH connections from network interfaces associated with the bastion 
 
 **Security note:** Restrict SSH from the internet to your own public IP address. Do not open port 22 to `0.0.0.0/0` unless there is a specific, controlled reason.
 
-**Screenshots to add:**
-- `images/04-public-ec2-security-group.png` — public EC2 inbound SSH rule.
-- `images/05-private-ec2-security-group.png` — private EC2 inbound SSH rule sourced from the bastion security group.
 
 ## 7. Step 5 — Verify both EC2 instances
 
@@ -182,17 +178,15 @@ Example values:
 
 ```text
 Public EC2
-Private IP: 10.0.1.10
+Private IP: 192.168.0.10
 Public IP:  13.x.x.x
 
 Private EC2
-Private IP: 10.0.2.10
+Private IP: 192.168.0.20
 Public IP:  None required
 ```
 
-**Screenshot to add:** EC2 Instances page showing both instances, their subnet, private IP, and public IP columns.
 
-Save as `images/06-ec2-instances.png`.
 
 ## 8. Step 6 — Connect from Windows to the public EC2
 
