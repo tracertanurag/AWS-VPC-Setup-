@@ -120,6 +120,8 @@ Private Subnet <img width="1912" height="827" alt="image" src="https://github.co
 5. Wait until its state becomes **Available**.
 
 **Important:** A public NAT Gateway must be placed in a public subnet. That subnet must have a route to an Internet Gateway. The NAT Gateway also needs an Elastic IP.
+<img width="1887" height="826" alt="Screenshot 2026-12-10 132537" src="https://github.com/user-attachments/assets/06c61645-288b-4817-bbcb-c2777bc5e384" />
+
 
 ## 5. Step 2 — Configure the public route table
 
