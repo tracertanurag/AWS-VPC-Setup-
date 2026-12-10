@@ -207,6 +207,7 @@ Run these commands **on the private EC2 instance**.
 ```bash
 nslookup google.com
 ```
+<img width="580" height="682" alt="Screenshot 2026-12-10 132803" src="https://github.com/user-attachments/assets/f629c853-4b0b-41d6-ad41-e40a682c7b39" />
 
 ### Test HTTPS connectivity
 
@@ -219,6 +220,9 @@ curl -I https://google.com
 ```bash
 curl https://checkip.amazonaws.com
 ```
+<img width="637" height="76" alt="Screenshot 2026-12-10 132905" src="https://github.com/user-attachments/assets/e2cefe65-2d5b-4e3f-a6c8-fe31d852e87f" />
+
+<img width="1891" height="248" alt="Screenshot 2026-12-10 132839" src="https://github.com/user-attachments/assets/48bb5d4c-afd8-4301-bf24-05fe71b4bd5a" />
 
 **Expected result:** The public IPv4 address returned should be the Elastic IP associated with the public NAT Gateway (assuming this is the instance's egress path and no other proxy or egress device is in use).
 
@@ -235,12 +239,8 @@ sudo dnf check-update
 sudo dnf upgrade -y
 ```
 
-### Amazon Linux 2
+<img width="1907" height="211" alt="Screenshot 2026-12-10 132958" src="https://github.com/user-attachments/assets/04d4a232-8e11-4686-8498-38fb6a4fd617" />
 
-```bash
-sudo yum check-update
-sudo yum update -y
-```
 
 ### Ubuntu
 
