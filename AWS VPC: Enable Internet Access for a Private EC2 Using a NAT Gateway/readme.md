@@ -155,6 +155,9 @@ Add or verify:
 
 <img width="1906" height="552" alt="image" src="https://github.com/user-attachments/assets/e88faf6c-ded1-47d6-9a49-4eea20047bc7" />
 
+<img width="1575" height="247" alt="Screenshot 2026-12-10 132034" src="https://github.com/user-attachments/assets/4113fbf0-6d50-44ea-b3a3-b87e0069d6fd" />
+
+
 
 Associate this route table with the **private subnet**. The default route sends traffic for destinations outside the VPC to the NAT Gateway.
 
