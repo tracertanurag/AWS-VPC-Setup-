@@ -101,15 +101,15 @@ VPC: 10.0.0.0/16
 | VPC CIDR (for example, `192.168.0.0/24`) | `local` |
 | `0.0.0.0/0` | Internet Gateway (`igw-...`) |
 
-<img width="1657" height="528" alt="Screenshot 2026-12-10 130136" src="https://github.com/user-attachments/assets/1c732361-9666-4951-9f3f-3b513e9c3c6e" />
-
 5. Open **Subnet associations** and confirm the public subnet is associated with this route table.
 
 The route to the Internet Gateway, together with a public IPv4 address and suitable security rules, enables the public EC2 instance to communicate with the internet.
 
-**Screenshot to add:** Public route table showing both the `local` route and the default route to the Internet Gateway.
+**Screenshot :** Public route table showing both the `local` route and the default route to the Internet Gateway.
 
-Save as `images/02-public-route-table.png`.
+ <img width="1637" height="417" alt="image" src="https://github.com/user-attachments/assets/44b0ea0f-580c-43e1-87ba-042a4d47eb06" />
+ <img width="1657" height="528" alt="Screenshot 2026-12-10 130136" src="https://github.com/user-attachments/assets/1c732361-9666-4951-9f3f-3b513e9c3c6e" />
+
 
 ## 5. Step 3 — Check the private route table
 
@@ -123,9 +123,10 @@ Save as `images/02-public-route-table.png`.
 
 A NAT Gateway is **not required** for SSH communication from the public EC2 to the private EC2 within the same VPC. A NAT Gateway is used for private-subnet resources that need outbound internet access, such as downloading operating-system updates.
 
-**Screenshot to add:** Private route table showing the local route and private subnet association.
+**Screenshot :** Private route table showing the local route and private subnet association.
 
-Save as `images/03-private-route-table.png`.
+<img width="1637" height="417" alt="image" src="https://github.com/user-attachments/assets/4c8a2c23-ed63-4314-8ef5-cd2502375b7f" />
+
 
 ## 6. Step 4 — Configure security groups
 
