@@ -98,8 +98,10 @@ VPC: 10.0.0.0/16
 
 | Destination | Target |
 |---|---|
-| VPC CIDR (for example, `10.0.0.0/16`) | `local` |
+| VPC CIDR (for example, `192.168.0.0/24`) | `local` |
 | `0.0.0.0/0` | Internet Gateway (`igw-...`) |
+
+<img width="1657" height="528" alt="Screenshot 2026-12-10 130136" src="https://github.com/user-attachments/assets/1c732361-9666-4951-9f3f-3b513e9c3c6e" />
 
 5. Open **Subnet associations** and confirm the public subnet is associated with this route table.
 
