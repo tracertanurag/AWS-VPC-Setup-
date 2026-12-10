@@ -17,7 +17,7 @@ The labs cover VPC creation, Internet Gateway configuration, Bastion Host connec
 Topics covered:
 - Creating a custom VPC.
 - Configuring IPv4 CIDR blocks.
-- Creating public and private subnets.
+- Creating public  subnets.
 - Creating and attaching an Internet Gateway.
 - Configuring route tables.
 - Associating subnets with route tables.
