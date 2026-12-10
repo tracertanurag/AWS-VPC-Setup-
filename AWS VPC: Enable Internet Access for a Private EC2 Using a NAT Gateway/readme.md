@@ -15,11 +15,11 @@ A hands-on AWS networking lab showing how to let an EC2 instance in a **private 
                            |
         +--------------------------------------+
         |               AWS VPC                |
-        |              10.0.0.0/16              |
+        |              192.168.0.0/24              |
         |                                      |
         |   +------------------------------+   |
         |   |         PUBLIC SUBNET        |   |
-        |   |         10.0.1.0/24          |   |
+        |   |      192.168.0.0/28          |   |
         |   |                              |   |
         |   |   +----------------------+   |   |
         |   |   |     NAT Gateway      |   |   |
@@ -35,7 +35,7 @@ A hands-on AWS networking lab showing how to let an EC2 instance in a **private 
         |                  |                   |
         |   +--------------|---------------+   |
         |   |        PRIVATE SUBNET        |   |
-        |   |        10.0.2.0/24           |   |
+        |   |      192.168.0.16/28         |   |
         |   |                              |   |
         |   |   +----------------------+   |   |
         |   |   |      Private EC2     |   |   |
@@ -77,8 +77,8 @@ Configure internet access for a private EC2 instance so it can:
 | VPC | `192.168.0.0/24` |
 | Public subnet | `192.168.0.0/28` |
 | Private subnet | `192.168.0.16/28` |
-| Public EC2 (bastion) | `192.168.0.9` (example private address) |
-| Private EC2 | `192.168.0.18` (example private address; no public IP) |
+| Public EC2 (bastion) | `192.168.0.10` (example private address) |
+| Private EC2 | `192.168.0.20` (example private address; no public IP) |
 | Internet Gateway | Attached to the VPC |
 | NAT Gateway | Public NAT Gateway in the public subnet |
 | Elastic IP | Associated with the NAT Gateway |
@@ -131,7 +131,7 @@ Ensure these routes exist:
 
 | Destination | Target |
 |---|---|
-| `10.0.0.0/16` | `local` |
+| `191.168.0.0/24` | `local` |
 | `0.0.0.0/0` | Internet Gateway (`igw-...`) |
 
 <img width="1672" height="520" alt="image" src="https://github.com/user-attachments/assets/d124e2be-742e-485d-878d-568dcd5c042a" />
@@ -150,7 +150,7 @@ Add or verify:
 
 | Destination | Target |
 |---|---|
-| `10.0.0.0/16` | `local` |
+| `192.168.0.0/24` | `local` |
 | `0.0.0.0/0` | NAT Gateway (`nat-...`) |
 
 <img width="1906" height="552" alt="image" src="https://github.com/user-attachments/assets/e88faf6c-ded1-47d6-9a49-4eea20047bc7" />
